@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T00:52:50.851Z",
+  "updatedAt": "2026-12-14T08:27:36.877Z",
   "models": [
     {
       "id": "claude-opus-5.5",
@@ -25,7 +25,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://openrouter.ai/models/anthropic/claude-opus-5.5",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": null,
@@ -35,7 +35,7 @@
           "score": 59,
           "source": "Artificial Analysis（经 OpenRouter）",
           "sourceUrl": "https://openrouter.ai/models/anthropic/claude-opus-5.5",
-          "asOf": "2026-12-07"
+          "asOf": "2026-12-14"
         }
       ],
       "sources": [
@@ -68,7 +68,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -121,7 +121,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -141,7 +141,7 @@
           "score": 21,
           "source": "Artificial Analysis（经 OpenRouter）",
           "sourceUrl": "https://openrouter.ai/models/deepseek/deepseek-v4-pro",
-          "asOf": "2026-12-07"
+          "asOf": "2026-12-14"
         },
         {
           "benchmark": "opencompass_overall",
@@ -221,7 +221,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -298,7 +298,7 @@
       "id": "doubao-seed-2.0-lite",
       "name": "豆包 Seed 2.0 Lite",
       "vendor": "bytedance",
-      "contextWindow": 256000,
+      "contextWindow": 262144,
       "maxOutput": 131072,
       "releaseDate": "2026-02-14",
       "knowledgeCutoff": null,
@@ -317,7 +317,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://www.volcengine.com/docs/82379/1330310",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -347,8 +347,8 @@
       "id": "doubao-seed-2.0-pro",
       "name": "豆包 Seed 2.0 Pro",
       "vendor": "bytedance",
-      "contextWindow": 256000,
-      "maxOutput": 128000,
+      "contextWindow": 262144,
+      "maxOutput": 131072,
       "releaseDate": "2026-02-14",
       "knowledgeCutoff": null,
       "openWeights": false,
@@ -366,7 +366,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://www.volcengine.com/docs/82379/1330310",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -392,8 +392,8 @@
       "id": "doubao-seed-2.1-lite",
       "name": "豆包 Seed 2.1 Lite",
       "vendor": "bytedance",
-      "contextWindow": 1024000,
-      "maxOutput": 256000,
+      "contextWindow": 1048576,
+      "maxOutput": 262144,
       "releaseDate": "2026-09-15",
       "knowledgeCutoff": null,
       "openWeights": false,
@@ -411,7 +411,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://www.volcengine.com/docs/82379/1330310",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -441,8 +441,8 @@
       "id": "doubao-seed-2.1-pro",
       "name": "豆包 Seed 2.1 Pro",
       "vendor": "bytedance",
-      "contextWindow": 1024000,
-      "maxOutput": 256000,
+      "contextWindow": 1048576,
+      "maxOutput": 262144,
       "releaseDate": "2026-06-23",
       "knowledgeCutoff": null,
       "openWeights": false,
@@ -460,7 +460,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://www.volcengine.com/docs/82379/1330310",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -519,8 +519,8 @@
       "id": "doubao-seed-2.1-turbo",
       "name": "豆包 Seed 2.1 Turbo",
       "vendor": "bytedance",
-      "contextWindow": 256000,
-      "maxOutput": 256000,
+      "contextWindow": 262144,
+      "maxOutput": 262144,
       "releaseDate": "2026-06-23",
       "knowledgeCutoff": null,
       "openWeights": false,
@@ -538,7 +538,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://www.volcengine.com/docs/82379/1330310",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -569,42 +569,6 @@
       ]
     },
     {
-      "id": "ernie-5.5-flash",
-      "name": "文心 5.5 Flash",
-      "vendor": "baidu",
-      "contextWindow": 1024000,
-      "maxOutput": 0,
-      "releaseDate": "2026-11-10",
-      "knowledgeCutoff": null,
-      "openWeights": null,
-      "capabilities": {
-        "reasoning": true,
-        "toolCall": true,
-        "structuredOutput": true,
-        "vision": false,
-        "cache": false
-      },
-      "priceUsd": null,
-      "priceCny": {
-        "input": 2,
-        "output": 8,
-        "cacheRead": 0.2,
-        "currency": "CNY",
-        "unit": "per_1m_tokens",
-        "sourceUrl": "https://finance.sina.cn/2026-11-11/detail-iniyixxy1994456.d.html",
-        "verifiedAt": "2026-11-25",
-        "status": "reported",
-        "note": "千帆忙时价；闲时 1/4，缓存命中 0.1；限时五折期间忙时 1/4"
-      },
-      "scores": [],
-      "sources": [
-        {
-          "name": "OpenRouter",
-          "ref": "baidu/ernie-5.5-flash-preview:free"
-        }
-      ]
-    },
-    {
       "id": "gemini-4-carbon",
       "name": "Gemini 4 Carbon",
       "vendor": "google",
@@ -627,7 +591,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://openrouter.ai/models/google/gemini-4-carbon",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": null,
@@ -637,7 +601,7 @@
           "score": 60,
           "source": "Artificial Analysis（经 OpenRouter）",
           "sourceUrl": "https://openrouter.ai/models/google/gemini-4-carbon",
-          "asOf": "2026-12-07"
+          "asOf": "2026-12-14"
         }
       ],
       "sources": [
@@ -670,7 +634,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -723,7 +687,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -776,7 +740,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://openrouter.ai/models/z-ai/glm-4.7-flash",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -825,7 +789,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -861,7 +825,7 @@
       "vendor": "zhipu",
       "contextWindow": 1000000,
       "maxOutput": 131072,
-      "releaseDate": "2026-06-13",
+      "releaseDate": "2026-06-16",
       "knowledgeCutoff": null,
       "openWeights": true,
       "capabilities": {
@@ -878,7 +842,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -930,7 +894,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -949,7 +913,7 @@
           "score": 32,
           "source": "Artificial Analysis（经 OpenRouter）",
           "sourceUrl": "https://openrouter.ai/models/z-ai/glm-5.3",
-          "asOf": "2026-12-07"
+          "asOf": "2026-12-14"
         },
         {
           "benchmark": "opencompass_overall",
@@ -1032,7 +996,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -1051,7 +1015,7 @@
           "score": 28,
           "source": "Artificial Analysis（经 OpenRouter）",
           "sourceUrl": "https://openrouter.ai/models/z-ai/glm-5.3-flash",
-          "asOf": "2026-12-07"
+          "asOf": "2026-12-14"
         },
         {
           "benchmark": "opencompass_overall",
@@ -1120,7 +1084,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -1168,7 +1132,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://openrouter.ai/models/openai/gpt-6.2-astra",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": null,
@@ -1178,7 +1142,7 @@
           "score": 62,
           "source": "Artificial Analysis（经 OpenRouter）",
           "sourceUrl": "https://openrouter.ai/models/openai/gpt-6.2-astra",
-          "asOf": "2026-12-07"
+          "asOf": "2026-12-14"
         }
       ],
       "sources": [
@@ -1211,7 +1175,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://platform.kimi.com/docs/api/chat",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -1264,7 +1228,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://platform.kimi.com/docs/api/chat",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -1317,7 +1281,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://platform.kimi.com/docs/api/chat",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -1337,7 +1301,7 @@
           "score": 17,
           "source": "Artificial Analysis（经 OpenRouter）",
           "sourceUrl": "https://openrouter.ai/models/moonshotai/kimi-k3",
-          "asOf": "2026-12-07"
+          "asOf": "2026-12-14"
         },
         {
           "benchmark": "opencompass_overall",
@@ -1399,7 +1363,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://platform.kimi.com/docs/api/chat",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -1419,7 +1383,7 @@
           "score": 47,
           "source": "Artificial Analysis（经 OpenRouter）",
           "sourceUrl": "https://openrouter.ai/models/moonshotai/kimi-k3.1-pro",
-          "asOf": "2026-12-07"
+          "asOf": "2026-12-14"
         },
         {
           "benchmark": "opencompass_overall",
@@ -1488,7 +1452,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://platform.minimax.cn/docs/guides/quickstart-preparation",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -1508,7 +1472,7 @@
           "score": 19,
           "source": "Artificial Analysis（经 OpenRouter）",
           "sourceUrl": "https://openrouter.ai/models/minimax/minimax-m3",
-          "asOf": "2026-12-07"
+          "asOf": "2026-12-14"
         },
         {
           "benchmark": "opencompass_overall",
@@ -1577,7 +1541,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://platform.minimax.cn/docs/guides/quickstart-preparation",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -1596,7 +1560,7 @@
           "score": 29,
           "source": "Artificial Analysis（经 OpenRouter）",
           "sourceUrl": "https://openrouter.ai/models/minimax/minimax-m3.1-flash",
-          "asOf": "2026-12-07"
+          "asOf": "2026-12-14"
         },
         {
           "benchmark": "opencompass_overall",
@@ -1679,7 +1643,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -1724,7 +1688,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -1769,7 +1733,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -1818,7 +1782,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -1863,7 +1827,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -1882,6 +1846,10 @@
         {
           "name": "models.dev",
           "ref": "alibaba-cn/qwen3.5-flash"
+        },
+        {
+          "name": "LiteLLM",
+          "ref": "dashscope/qwen3.5-flash"
         }
       ]
     },
@@ -1908,7 +1876,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -1953,7 +1921,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -2002,7 +1970,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -2051,7 +2019,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -2100,7 +2068,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -2149,7 +2117,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -2202,7 +2170,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -2251,7 +2219,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -2271,7 +2239,7 @@
           "score": 28,
           "source": "Artificial Analysis（经 OpenRouter）",
           "sourceUrl": "https://openrouter.ai/models/qwen/qwen3.8-flash",
-          "asOf": "2026-12-07"
+          "asOf": "2026-12-14"
         },
         {
           "benchmark": "opencompass_overall",
@@ -2340,7 +2308,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -2418,7 +2386,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -2438,7 +2406,7 @@
           "score": 43,
           "source": "Artificial Analysis（经 OpenRouter）",
           "sourceUrl": "https://openrouter.ai/models/qwen/qwen4-max",
-          "asOf": "2026-12-07"
+          "asOf": "2026-12-14"
         },
         {
           "benchmark": "opencompass_overall",
@@ -2521,7 +2489,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://platform.stepfun.com/docs/zh/overview/concept",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -2566,7 +2534,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://platform.stepfun.com/docs/zh/overview/concept",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
@@ -2615,7 +2583,7 @@
         "currency": "USD",
         "unit": "per_1m_tokens",
         "sourceUrl": "https://platform.stepfun.com/docs/zh/overview/concept",
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-14",
         "status": "auto"
       },
       "priceCny": {
