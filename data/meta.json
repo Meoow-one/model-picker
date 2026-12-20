@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-20",
   "modelCount": 43,
   "cnyVerified": 33,
   "cnyReported": 7,
@@ -51,20 +51,20 @@
     {
       "name": "models.dev",
       "ok": true,
-      "fetchedAt": "2026-12-14",
-      "count": 10101
+      "fetchedAt": "2026-12-20",
+      "count": 10594
     },
     {
       "name": "OpenRouter",
       "ok": true,
-      "fetchedAt": "2026-12-14",
-      "count": 466
+      "fetchedAt": "2026-12-20",
+      "count": 479
     },
     {
       "name": "LiteLLM",
       "ok": true,
-      "fetchedAt": "2026-12-14",
-      "count": 7502
+      "fetchedAt": "2026-12-20",
+      "count": 7635
     }
   ],
   "warnings": [
@@ -75,15 +75,16 @@
     "deepseek-v4-flash: LiteLLM 输入价 0.3 与主数据源 0.15 差异 100%",
     "deepseek-v4.1-flash: 渠道价差 83%（官方 0.29754 vs OpenRouter 0.05 USD/M）",
     "glm-5.3: 渠道价差 94%（官方 1.19516 vs OpenRouter 0.0697 USD/M）",
+    "glm-5.3-flash: 渠道价差 65%（官方 0.11952 vs OpenRouter 0.042 USD/M）",
     "glm-5.2: 渠道价差 48%（官方 1.19516 vs OpenRouter 0.62 USD/M）",
-    "glm-5.1: 渠道价差 56%（官方 0.89637 vs OpenRouter 1.4 USD/M）",
     "glm-5.1: LiteLLM 输入价 1.4 与主数据源 0.89637 差异 56%",
     "glm-4.7: LiteLLM 输入价 0.6 与主数据源 0.44819 差异 34%",
     "glm-4.5-air: 渠道价差 67%（官方 0.11952 vs OpenRouter 0.2 USD/M）",
     "glm-4.5-air: LiteLLM 输入价 0.2 与主数据源 0.11952 差异 67%",
-    "kimi-k3.1-pro: 渠道价差 89%（官方 1.9437 vs OpenRouter 0.21 USD/M）",
-    "kimi-k3: 渠道价差 50%（官方 2.9879 vs OpenRouter 1.5 USD/M）",
+    "kimi-k3.1-pro: 渠道价差 89%（官方 1.9437 vs OpenRouter 0.207 USD/M）",
+    "kimi-k3: 渠道价差 94%（官方 2.9879 vs OpenRouter 0.192 USD/M）",
     "doubao-seed-2.0-lite: 渠道价差 181%（官方 0.08906 vs OpenRouter 0.25 USD/M）",
+    "minimax-m3.1-flash: 渠道价差 50%（官方 0.1494 vs OpenRouter 0.075 USD/M）",
     "step-5-preview: OpenRouter 中未找到 \"stepfun/step-5-preview\"",
     "hunyuan-a13b: models.dev 中未找到 \"siliconflow-cn/tencent/Hunyuan-A13B-Instruct\"",
     "hunyuan-a13b: 两个源都未匹配到，跳过",
